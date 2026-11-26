@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> In Varn Hollow tonight: light rain, scattered regret, and fog so thick the mountains have filed a formal noise complaint.
+> In Varn Hollow tonight: light rain, scattered regret, and fog so thick the mountains filed a formal noise complaint.
