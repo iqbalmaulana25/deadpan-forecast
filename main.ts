@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
 const line =
-  "In Varn Hollow tonight: light rain, scattered regret, and a 90% chance the fog files a formal noise complaint against the mountains.";
+  "In Varn Hollow tonight: light rain, scattered regret, and fog so thick the mountains have filed a formal noise complaint.";
 
 // Gate guard: the scorer only accepts a single line of 1..160 characters
 // (counted with the trailing newline this program writes).
