@@ -1,6 +1,7 @@
 // Deadpan Forecasts for Cities That Do Not Exist
 // Writes one weather forecast line (1..160 characters) for an invented
-// city to /output/entry.txt.
+// city to /output/entry.txt. The line is read out deadpan, like a
+// straight-faced meteorologist who has seen it all and is not impressed.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
